@@ -123,7 +123,7 @@ export const VP_PRICING: PricingPlansProps = {
       limits: ["2 establishments", "50 employees", "3 team logins", "1 GB file storage"],
       features: ["Full-auto monthly payroll", "PF, ESI, PT & LWF compliance", "Form A / B / C / D registers & payslips", "EPF ECR & ESIC return files", "Email support (48 h)"],
       excluded: [
-        "Client self-service logins",
+        "No Client self-service logins",
         "TDS Calculations (Form 16)",
         "Bulk Form B + D & multi-month reimbursement",
         "Annual returns — bonus, gratuity, LWF, 3A/6A",
@@ -145,7 +145,7 @@ export const VP_PRICING: PricingPlansProps = {
         "Enable Features",
         "Everything in Starter",
         "TDS Calculations (Form 16)",
-        "Client self-service logins",
+        "Client self-service logins (50%)",
         "Bulk Form B + D & multi-month reimbursement",
         "Annual returns — bonus, gratuity, LWF, 3A/6A",
         "Priority support (8 h)"
@@ -169,6 +169,7 @@ export const VP_PRICING: PricingPlansProps = {
         "Unlimited establishments & employees",
         "Filing matrix & Daily MIS",
         "EPF Delay Calculator",
+        "Unlimited client logins",
         "Group Report (of Branches)",
         "Chat, email & shared calendar for your team",
         "Audit log & data residency options",

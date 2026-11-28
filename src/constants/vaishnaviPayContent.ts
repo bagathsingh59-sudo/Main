@@ -122,18 +122,40 @@ export const VP_PRICING: PricingPlansProps = {
       cta: { label: "Start free demo", href: DEMO },
       limits: ["2 establishments", "50 employees", "3 team logins", "1 GB file storage"],
       features: ["Full-auto monthly payroll", "PF, ESI, PT & LWF compliance", "Form A / B / C / D registers & payslips", "EPF ECR & ESIC return files", "Email support (48 h)"],
-      excluded: ["Client self-service logins", "Bulk multi-month reports", "REST API"],
+      excluded: [
+        "Client self-service logins",
+        "TDS Calculations (Form 16)",
+        "Bulk Form B + D & multi-month reimbursement",
+        "Annual returns — bonus, gratuity, LWF, 3A/6A",
+        "Filing matrix & Daily MIS",
+        "EPF Delay Calculator",
+        "Group Report (of Branches)",
+        "Priority support (8 h)"
+      ],
     },
     {
       name: "Professional",
-      monthly: "₹2,500",
-      yearly: "₹25,000",
+      monthly: "₹5,000",
+      yearly: "₹50,000",
       description: "For CA firms & payroll consultants.",
       cta: { label: "Choose Professional", href: DEMO },
       popular: true,
       limits: ["12 establishments", "200 employees", "15 team logins", "3 GB file storage"],
-      features: ["Everything in Starter", "Client self-service logins", "Bulk Form B + D & multi-month reimbursement", "Annual returns — bonus, gratuity, LWF, 3A/6A", "Filing matrix & Daily MIS", "Priority support (8 h)"],
-      excluded: ["REST API", "Dedicated account manager"],
+      features: [
+        "Enable Features",
+        "Everything in Starter",
+        "TDS Calculations (Form 16)",
+        "Client self-service logins",
+        "Bulk Form B + D & multi-month reimbursement",
+        "Annual returns — bonus, gratuity, LWF, 3A/6A",
+        "Priority support (8 h)"
+      ],
+      excluded: [
+        "Filing matrix & Daily MIS",
+        "EPF Delay Calculator",
+        "Group Report (of Branches)",
+        "Dedicated Support Representative"
+      ],
     },
     {
       name: "Enterprise",
@@ -142,7 +164,16 @@ export const VP_PRICING: PricingPlansProps = {
       description: "For large consultancies & multi-branch groups.",
       cta: { label: "Talk to us", href: DEMO },
       limits: ["Unlimited establishments", "Unlimited employees", "Unlimited team logins", "10 GB file storage"],
-      features: ["Everything in Professional", "Unlimited establishments & employees", "REST API", "Chat, email & shared calendar for your team", "Audit log & data residency options", "Dedicated account manager"],
+      features: [
+        "Everything in Professional",
+        "Unlimited establishments & employees",
+        "Filing matrix & Daily MIS",
+        "EPF Delay Calculator",
+        "Group Report (of Branches)",
+        "Chat, email & shared calendar for your team",
+        "Audit log & data residency options",
+        "Dedicated Support Representative"
+      ],
     },
   ],
   custom: {

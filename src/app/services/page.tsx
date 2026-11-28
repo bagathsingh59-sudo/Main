@@ -4,7 +4,6 @@ import { LegacySection } from "@/components/orisa/legacy/LegacySection";
 import { S1Hero } from "@/components/orisa/legacy/S1Hero";
 import { SvcPanels } from "@/components/orisa/legacy/SvcPanels";
 import { S1Gallery } from "@/components/orisa/legacy/S1Gallery";
-import { S1Pricing } from "@/components/orisa/legacy/S1Pricing";
 import { FaqBlock } from "@/components/orisa/legacy/FaqBlock";
 import { ContactBlock } from "@/components/orisa/legacy/ContactBlock";
 import { contactDetails, contactForm, faqItems, serviceRows } from "@/components/orisa/fromSettings";
@@ -49,9 +48,6 @@ export default async function ServicesPage() {
       </LegacySection>
       <LegacySection>
         <S1Gallery />
-      </LegacySection>
-      <LegacySection id="pricing">
-        <S1Pricing contact={contactDetails(settings)} />
       </LegacySection>
       <LegacySection id="faq">
         <FaqBlock items={faqItems(settings)} />
